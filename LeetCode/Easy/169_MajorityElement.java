@@ -23,9 +23,9 @@ class Solution {
             if(element==nums[i])
              count++;
         }
-        if(count>nums.length/2)
+        
          return element;
-         return 0;
+        
     
 }
 }
