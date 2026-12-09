@@ -7,7 +7,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 
 | Platform | Total Solved | Easy | Medium | Hard | Basic/School | Rank / Score |
 | --- | --- | --- | --- | --- | --- | --- |
-| [LeetCode](https://leetcode.com/u/CoPiZQFIVt/) | 28 | 17 | 10 | 1 | - | #4,196,139 |
+| [LeetCode](https://leetcode.com/u/CoPiZQFIVt/) | 29 | 17 | 11 | 1 | - | #4,196,139 |
 | [GeeksforGeeks](https://www.geeksforgeeks.org/profile/varshi7eu) | 49 | 25 | 17 | 0 | 7 | Score: 117 |
-| **Total** | **77** | **42** | **27** | **1** | **7** | - |
+| **Total** | **78** | **42** | **28** | **1** | **7** | - |
 <!-- COMMITDSA_END -->
