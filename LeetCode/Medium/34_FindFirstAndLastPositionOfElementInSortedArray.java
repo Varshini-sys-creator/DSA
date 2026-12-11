@@ -1,0 +1,57 @@
+/**
+ * Problem Link : https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/
+ * Platform     : LeetCode
+ * Difficulty   : Medium
+ */
+
+class Solution {
+    public int[] searchRange(int[] nums, int target) {
+        return new int[] {First(nums,target), Last(nums,target)};
+    }
+        
+        private int First(int[]nums,int target){
+            int left=0;
+            int right=nums.length-1;
+            int first=-1;
+
+            while(left<=right){
+                int mid=(left+((right-left)/2));
+
+                if(nums[mid]==target){
+                    first=mid;
+                    right=mid-1;
+                }
+
+                else if(nums[mid]<target)
+                  left=mid+1;
+                
+                else
+                 right=mid-1;
+
+            }
+            return first;
+
+        }
+        private int Last(int[] nums,int target){
+            int left=0;
+            int right=nums.length-1;
+            int last=-1;
+
+            while(left<=right){
+                int mid=(left+((right-left)/2));
+
+                if(nums[mid]==target){
+                    last=mid;
+                    left=mid+1;
+                }
+
+                else if(nums[mid]<target)
+                 left=mid+1;
+
+                else
+                  right=mid-1;
+            }
+            return last;
+        }
+    
+}
